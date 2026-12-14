@@ -15,7 +15,7 @@ sidebar:
   # Sidebar links
   email: example@email.com
   phone: 012 345 6789
-  timezone: Central European Standard Time, UTC +1
+  timezone: UTC +1 / Central European Time (CET)
   citizenship: 
   website: https://example.com/ # Include the full website URL, including "http://" or "https://".
   linkedin: 
